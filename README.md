@@ -1,4 +1,5 @@
 # Inventory Management System
+This project is open-source and free to use under the MIT License.
 
 A full-stack inventory, procurement, POS, and customer commerce platform built with a React + TypeScript customer/staff frontend, a Java 21 Spring Boot 3 REST API, MySQL 8, and Flyway migrations (`V1` through `V8`).
 
